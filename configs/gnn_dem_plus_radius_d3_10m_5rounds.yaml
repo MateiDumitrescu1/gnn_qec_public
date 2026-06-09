@@ -1,0 +1,21 @@
+model: edge_feature_gnn
+graph_type: dem_plus_radius
+distance: 3
+basis: z
+p: 0.001
+train_rounds: [1, 5, 9, 13, 17]
+shots_per_round: 2000000
+data_dir: data/processed/d3_10m_5rounds
+hidden_dim: 128
+num_layers: 6
+dropout: 0.10
+batch_size: 2048
+learning_rate: 0.001
+weight_decay: 0.0001
+max_epochs: 10
+patience: 5
+graph_radius: 0.6
+add_self_loops: true
+mixed_precision: true
+round_sampling: uniform
+seed: 1234

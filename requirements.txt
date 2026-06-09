@@ -1,0 +1,13 @@
+torch
+stim
+pymatching
+numpy
+scipy
+pandas
+matplotlib
+tqdm
+h5py
+zarr
+pyyaml
+scikit-learn
+pytest

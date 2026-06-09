@@ -1,0 +1,15 @@
+model: lstm
+distance: 3
+basis: z
+p: 0.001
+train_rounds: [1, 5, 9, 13, 17, 21, 25, 29, 33, 37]
+shots_per_round: 10000
+data_dir: data/processed/d3_100k
+hidden_dim: 64
+dropout: 0.20
+batch_size: 256
+learning_rate: 0.001
+max_epochs: 100
+patience: 20
+aux_weight: 0.5
+seed: 1234

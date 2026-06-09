@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.env
+.venv/
+venv/
+
+# Generated project artifacts
+results/
+data/
+datasets/
+checkpoints/
+wandb/
+
+# OS/editor noise
+.DS_Store
+.idea/
+.vscode/

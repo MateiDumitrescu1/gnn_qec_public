@@ -1,0 +1,16 @@
+model: gnn
+distance: 3
+basis: z
+p: 0.001
+train_rounds: [1, 5]
+shots_per_round: 100
+data_dir: data/processed/smoke
+hidden_dim: 16
+num_layers: 2
+dropout: 0.10
+batch_size: 32
+learning_rate: 0.001
+weight_decay: 0.0001
+max_epochs: 1
+patience: 1
+seed: 1234
